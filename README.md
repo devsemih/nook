@@ -158,4 +158,4 @@ Issues and pull requests are welcome. If you're planning something bigger, open 
 
 ## License
 
-[MIT](LICENSE) © 2026 Odin Studio
+[MIT](LICENSE) © 2026 Semih Aslan
